@@ -1,5 +1,3 @@
-# VLBW-Florida-SAS.
-Logistic regression analysis of perinatal and sociodemographic risk factors for very low birth weight in 186,563 Florida singleton infants, using SAS.
 # Risk Factors for Very Low Birth Weight in Florida Singleton Infants
 
 This project identifies perinatal and sociodemographic risk factors associated with very low birth weight (VLBW, birth weight less than 1500 grams) among singleton infants born in Florida in 1993. The analysis was done in SAS.
@@ -34,9 +32,13 @@ The data set is not included in this repository.
 
 ## Files
 
-- `code/vlbw_analysis.sas`: full SAS code
-- `report/VLBW_Florida_Report.pdf`: final report
+- [`code/vlbw_analysis.sas`](code/vlbw_analysis.sas): full SAS code
+- [`VLBW_Florida_Report.pdf`](VLBW_Florida_Report.pdf): final report
 
 ## How to Run
 
 Open `code/vlbw_analysis.sas` in SAS, set `data_path` and `out_file` at the top of the file, and run the program.
+
+## Author
+
+Kakoli Khatun
