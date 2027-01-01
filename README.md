@@ -2,7 +2,7 @@
 
 This project identifies perinatal and sociodemographic risk factors associated with very low birth weight (VLBW, birth weight less than 1500 grams) among singleton infants born in Florida in 1993. The analysis was done in SAS.
 
-This was completed as a course project for STA 517 at the University at Buffalo.
+This was completed as a course project for STA 517 in Spring 2026 at the University at Buffalo.
 
 ## Data
 
